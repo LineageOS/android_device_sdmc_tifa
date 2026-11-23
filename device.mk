@@ -3,10 +3,6 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-## Bluetooth
-PRODUCT_PACKAGES += \
-    BluetoothOverlayTarget
-
 ## Init
 PRODUCT_PACKAGES += \
     init.tifa.bluetooth.rc
