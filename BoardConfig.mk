@@ -34,6 +34,7 @@ BOARD_HOSTAPD_DRIVER := NL80211
 BOARD_WPA_SUPPLICANT_DRIVER := NL80211
 WIFI_DRIVER_SOCKET_IFACE := wlan0
 WPA_SUPPLICANT_VERSION := VER_0_8_X
+WIFI_AVOID_IFACE_RESET_MAC_CHANGE := true
 
 ## Include the common tree BoardConfig makefile
 include device/amlogic/ne-common/BoardConfigCommon.mk
